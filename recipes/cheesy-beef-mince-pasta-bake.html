@@ -186,8 +186,20 @@
     <div class="signup-box">
       <h2>Join our tea table</h2>
       <p>Get new weekly meal plans and family recipes delivered straight to your inbox.</p>
-      <form class="signup-form" onsubmit="return false;">
-        <input type="email" placeholder="Your email address">
+      <iframe name="wft_signup" title="Signup" style="display:none;width:0;height:0;border:0"></iframe>
+      <form class="signup-form" method="POST" action="https://zcv2-zcmp.maillist-manage.eu/weboptin.zc" target="wft_signup" accept-charset="UTF-8" onsubmit="var n=this.parentNode.querySelector('.signup-note,.small'); if(n) n.textContent='Thanks — check your inbox to confirm.';">
+        <input type="email" name="CONTACT_EMAIL" placeholder="Your email address" required>
+        <input type="hidden" name="zx" value="14af392fac">
+        <input type="hidden" name="zcvers" value="2.0">
+        <input type="hidden" name="oldListIds" value="">
+        <input type="hidden" name="mode" value="OptinCreateView">
+        <input type="hidden" name="zcld" value="">
+        <input type="hidden" name="zctd" value="">
+        <input type="hidden" name="submitType" value="optinCustomView">
+        <input type="hidden" name="zc_trackCode" value="ZCFORMVIEW">
+        <input type="hidden" name="zc_formIx" value="3z75061865d7aa5a55c847897fb1dc45d45e17b1cc6b4b5217be735ceead05eb3d">
+        <input type="hidden" name="formType" value="QuickForm">
+        <input type="hidden" name="viewFrom" value="URL_ACTION">
         <button type="submit">Let's do this!</button>
       </form>
       <p class="signup-note">No spam. Cancel anytime. Just good food.</p>
