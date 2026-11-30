@@ -193,7 +193,7 @@
       <script type="text/javascript" src="https://ma.zoho.eu/js/optin.min.js" onload="setupSF('sf3z75061865d7aa5a55c847897fb1dc45d45e17b1cc6b4b5217be735ceead05eb3d','ZCFORMVIEW',false,'light',false,'undefined')"></script>
       <script type="text/javascript">function runOnFormSubmit_sf3z75061865d7aa5a55c847897fb1dc45d45e17b1cc6b4b5217be735ceead05eb3d(th){var n=th && th.parentNode && th.parentNode.querySelector('.signup-note,.small'); if(n) n.textContent="Thanks — you are on the list.";}</script>
       <iframe name="_zcSignup" title="Signup" style="display:none;width:0;height:0;border:0"></iframe>
-      <form class="signup-form" method="POST" id="zcampaignOptinForm" action="https://zcv2-zcmp.maillist-manage.eu/weboptin.zc" target="_zcSignup" accept-charset="UTF-8">
+      <form class="signup-form" method="POST" id="zcampaignOptinForm" action="https://zcv2-zcmp.maillist-manage.eu/weboptin.zc" target="_zcSignup" accept-charset="UTF-8" onsubmit="var n=this.parentNode.querySelector('.signup-note,.small'); if(n) n.textContent='Thanks — you are on the list.';">
         <input type="email" name="CONTACT_EMAIL" id="EMBED_FORM_EMAIL_LABEL" placeholder="Your email address" required>
         <input type="hidden" name="zx" id="cmpZuid" value="14af392fac">
         <input type="hidden" name="zcvers" value="2.0">
@@ -207,7 +207,7 @@
         <input type="hidden" name="formType" id="formType" value="QuickForm">
         <input type="hidden" id="viewFrom" value="URL_ACTION">
         <span style="display:none" id="dt_CONTACT_EMAIL">1,true,6,Contact Email,2</span>
-        <button type="button" name="SIGNUP_SUBMIT_BUTTON" id="zcWebOptin">Let's do this!</button>
+        <button type="submit" name="SIGNUP_SUBMIT_BUTTON" id="zcWebOptin">Let's do this!</button>
       </form>
       <p class="signup-note">No spam. Cancel anytime. Just good food.</p>
     </div>
