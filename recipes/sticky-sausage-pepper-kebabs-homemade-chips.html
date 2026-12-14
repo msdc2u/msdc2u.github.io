@@ -76,7 +76,15 @@
     .footer-nav div { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
     .footer-nav a { font-size: 14px; color: rgba(3,2,2,0.65); text-decoration: none; font-family: var(--font-body); }
     .footer-copy { font-size: 13px; color: rgba(3,2,2,0.5); }
-  </style>
+  
+    .print-btn { display:block; width:fit-content; margin-top:14px; background:var(--black); color:#fff; border:none; border-radius:999px; padding:10px 22px; font-family:var(--font-heading); font-weight:700; font-size:15px; cursor:pointer; }
+    .print-btn:hover { opacity:.85; }
+    @media print {
+      .site-header, .top-banner, .breadcrumb, .recipe-image, .print-btn, footer, .site-footer { display:none !important; }
+      body { background:#fff !important; }
+      .recipe-hero, .recipe-body { display:block !important; }
+    }
+</style>
   <link rel="stylesheet" href="../css/responsive.css">
   <script type="application/ld+json">
   {
@@ -164,6 +172,7 @@
         </div>
       </div>
       <div class="cost-pill">Low cost</div>
+      <button class="print-btn" onclick="window.print()">🖨 Print recipe</button>
     </div>
   </div>
 

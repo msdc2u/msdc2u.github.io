@@ -80,6 +80,14 @@
       .header-inner, .breadcrumb, .recipe-hero, .recipe-body, .signup-wrap { padding-left: 20px; padding-right: 20px; }
       .ingredients-box { position: static; }
     }
+
+    .print-btn { display:block; width:fit-content; margin-top:14px; background:var(--black); color:#fff; border:none; border-radius:999px; padding:10px 22px; font-family:var(--font-heading); font-weight:700; font-size:15px; cursor:pointer; }
+    .print-btn:hover { opacity:.85; }
+    @media print {
+      .site-header, .top-banner, .breadcrumb, .recipe-image, .print-btn, footer, .site-footer { display:none !important; }
+      body { background:#fff !important; }
+      .recipe-hero, .recipe-body { display:block !important; }
+    }
 </style>
   <link rel="stylesheet" href="../css/responsive.css">
   <script type="application/ld+json">
@@ -156,6 +164,7 @@
         <div class="meta-badge">Serves 4</div>
       </div>
       <div class="cost-pill">Low cost</div>
+      <button class="print-btn" onclick="window.print()">🖨 Print recipe</button>
     </div>
   </div>
   <div class="recipe-body">
