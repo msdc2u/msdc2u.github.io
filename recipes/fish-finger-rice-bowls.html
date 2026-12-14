@@ -32,7 +32,15 @@
     ul, ol { margin-bottom: 24px; padding-left: 22px; }
     li { margin-bottom: 8px; }
     .note { background: #fff; border-radius: 16px; padding: 24px; margin-top: 40px; box-shadow: 0 2px 12px rgba(3,2,2,0.06); }
-  </style>
+  
+    .print-btn { display:block; width:fit-content; margin-top:14px; background:var(--black); color:#fff; border:none; border-radius:999px; padding:10px 22px; font-family:var(--font-heading); font-weight:700; font-size:15px; cursor:pointer; }
+    .print-btn:hover { opacity:.85; }
+    @media print {
+      .site-header, .top-banner, .breadcrumb, .recipe-image, .print-btn, footer, .site-footer { display:none !important; }
+      body { background:#fff !important; }
+      .recipe-hero, .recipe-body { display:block !important; }
+    }
+</style>
 </head>
 <body>
   <header class="site-header">
@@ -52,6 +60,7 @@
   <div class="content">
     <h1>Crispy Fish Finger Rice Bowls</h1>
     <p class="intro">Crispy fish fingers with ginger and soy flavoured rice and peas. A quick, tasty family tea that feels a bit different.</p>
+    <button class="print-btn" onclick="window.print()">🖨 Print recipe</button>
     <h2>Ingredients (serves 4)</h2>
     <ul>
       <li>20 fish fingers</li>
