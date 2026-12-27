@@ -62,6 +62,7 @@
     .cost-dot { width: 7px; height: 7px; border-radius: 50%; }
     .cost-low .cost-dot { background: #4CAF50; }
     .cost-mid .cost-dot { background: #FFC107; }
+    .cost-high .cost-dot { background: #E57373; }
     .serves { font-size: 12px; color: rgba(3,2,2,0.4); }
 
     /* FOOTER */
@@ -124,8 +125,85 @@
   </div>
 
   <div class="recipes-wrap">
-    <p class="results-count" id="resultsCount">Showing all 154 recipes</p>
+    <p class="results-count" id="resultsCount">Showing all 161 recipes</p>
     <div class="recipe-grid" id="recipeGrid">
+        <a href="recipes/smash-burger-flatbreads-with-cheese.html" class="recipe-card" data-cat="Fakeaways">
+          <div class="card-image"><img src="images/recipes/smash-burger-flatbreads-with-cheese/hero.jpg" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <span class="cat-tag">Fakeaways</span>
+            <h3>Smash Burger Flatbreads with Cheese</h3>
+            <div class="card-meta">
+              <span class="cost-badge cost-mid"><span class="cost-dot"></span>Mid cost</span>
+              <span class="serves">Serves 4</span>
+            </div>
+          </div>
+        </a>
+        <a href="recipes/cheesy-chicken-quesadillas-with-cucumber-sticks.html" class="recipe-card" data-cat="Kids Will Eat It">
+          <div class="card-image"><img src="images/recipes/cheesy-chicken-quesadillas-with-cucumber-sticks/hero.jpg" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <span class="cat-tag">Kids Will Eat It</span>
+            <h3>Cheesy Chicken Quesadillas with Cucumber Sticks</h3>
+            <div class="card-meta">
+              <span class="cost-badge cost-mid"><span class="cost-dot"></span>Mid cost</span>
+              <span class="serves">Serves 4</span>
+            </div>
+          </div>
+        </a>
+        <a href="recipes/creamy-bacon-and-sweetcorn-pasta.html" class="recipe-card" data-cat="Pasta">
+          <div class="card-image"><img src="images/recipes/creamy-bacon-and-sweetcorn-pasta/hero.jpg" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <span class="cat-tag">Pasta</span>
+            <h3>Creamy Bacon &amp; Sweetcorn Pasta</h3>
+            <div class="card-meta">
+              <span class="cost-badge cost-low"><span class="cost-dot"></span>Low cost</span>
+              <span class="serves">Serves 4</span>
+            </div>
+          </div>
+        </a>
+        <a href="recipes/peri-peri-chicken-thighs-with-rice-and-peppers.html" class="recipe-card" data-cat="Fakeaways">
+          <div class="card-image"><img src="images/recipes/peri-peri-chicken-thighs-with-rice-and-peppers/hero.jpg" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <span class="cat-tag">Fakeaways</span>
+            <h3>Peri-Peri Chicken Thighs with Rice &amp; Peppers</h3>
+            <div class="card-meta">
+              <span class="cost-badge cost-mid"><span class="cost-dot"></span>Mid cost</span>
+              <span class="serves">Serves 4</span>
+            </div>
+          </div>
+        </a>
+        <a href="recipes/lemon-butter-salmon-with-sliced-roast-potatoes-and-green-beans.html" class="recipe-card" data-cat="Fish">
+          <div class="card-image"><img src="images/recipes/lemon-butter-salmon-with-sliced-roast-potatoes-and-green-beans/hero.jpg" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <span class="cat-tag">Fish</span>
+            <h3>Lemon Butter Salmon with Sliced Roast Potatoes &amp; Green Beans</h3>
+            <div class="card-meta">
+              <span class="cost-badge cost-high"><span class="cost-dot"></span>High-ish cost</span>
+              <span class="serves">Serves 4</span>
+            </div>
+          </div>
+        </a>
+        <a href="recipes/sweet-and-sour-pork-steak-traybake-with-peppers-and-potatoes.html" class="recipe-card" data-cat="Traybakes">
+          <div class="card-image"><img src="images/recipes/sweet-and-sour-pork-steak-traybake-with-peppers-and-potatoes/hero.jpg" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <span class="cat-tag">Traybakes</span>
+            <h3>Sweet &amp; Sour Pork Steak Traybake with Peppers &amp; Potatoes</h3>
+            <div class="card-meta">
+              <span class="cost-badge cost-mid"><span class="cost-dot"></span>Mid cost</span>
+              <span class="serves">Serves 4</span>
+            </div>
+          </div>
+        </a>
+        <a href="recipes/beef-mince-loaded-jackets-with-cheese-and-sweetcorn.html" class="recipe-card" data-cat="Family Favourites">
+          <div class="card-image"><img src="images/recipes/beef-mince-loaded-jackets-with-cheese-and-sweetcorn/hero.jpg" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <span class="cat-tag">Family Favourites</span>
+            <h3>Beef Mince Loaded Jackets with Cheese &amp; Sweetcorn</h3>
+            <div class="card-meta">
+              <span class="cost-badge cost-low"><span class="cost-dot"></span>Low cost</span>
+              <span class="serves">Serves 4</span>
+            </div>
+          </div>
+        </a>
         <a href="recipes/leftover-turkey-fried-rice.html" class="recipe-card" data-cat="Fakeaways">
           <div class="card-image"><img src="images/recipes/leftover-turkey-fried-rice/hero.jpg" alt="" loading="lazy"></div>
           <div class="card-body">
@@ -1890,7 +1968,7 @@
           card.classList.add('hidden');
         }
       });
-      document.getElementById('resultsCount').textContent = visible === 147 ? 'Showing all 154 recipes' : `Showing ${visible} recipe${visible === 1 ? '' : 's'}`;
+      document.getElementById('resultsCount').textContent = visible === 161 ? 'Showing all 161 recipes' : `Showing ${visible} recipe${visible === 1 ? '' : 's'}`;
     }
   </script>
 

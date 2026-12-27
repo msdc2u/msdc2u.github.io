@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 15 Meal Plan – What's For Tea</title>
+  <meta name="description" content="Week 15 family meal plan with 7 simple recipes — smash burger flatbreads with cheese, cheesy chicken quesadillas with cucumber sticks, creamy bacon &amp; sweetcorn pasta, peri-peri chicken thighs with rice &amp; peppers, lemon butter salmon with sliced roast potatoes &amp; green beans, sweet &amp; sour pork steak traybake with peppers &amp; potatoes, beef mince loaded jackets with cheese &amp; sweetcorn.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --pink: #F6979A; --black: #030202; --cream: #FDF5EA; --mustard: #E5C868;
+      --font-heading: 'Plus Jakarta Sans', sans-serif;
+      --font-body: 'Work Sans', sans-serif;
+    }
+    body { background: var(--cream); font-family: var(--font-body); color: var(--black); }
+
+    .site-header { background: var(--cream); border-bottom: 1.5px solid rgba(3,2,2,0.08); position: sticky; top: 0; z-index: 100; }
+    .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 48px; height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+    .site-logo { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
+    .site-logo img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+    .site-nav { display: flex; align-items: center; gap: 4px; list-style: none; flex: 1; justify-content: center; }
+    .site-nav a { font-size: 15px; font-weight: 500; color: var(--black); text-decoration: none; padding: 6px 16px; border-radius: 999px; transition: background 0.18s; white-space: nowrap; }
+    .site-nav a:hover { background: rgba(246,151,154,0.15); }
+    .site-nav a.active { color: var(--pink); font-weight: 600; }
+    .btn-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--pink); color: var(--black); font-size: 15px; font-weight: 600; padding: 11px 24px; border-radius: 999px; text-decoration: none; white-space: nowrap; flex-shrink: 0; transition: background 0.18s; }
+    .btn-cta:hover { background: #f0878a; }
+
+    .page-header { max-width: 1200px; margin: 40px auto 0; padding: 0 48px; }
+    .back-link { display: inline-flex; align-items: center; gap: 8px; color: var(--pink); text-decoration: none; font-weight: 600; margin-bottom: 24px; }
+    .back-link:hover { text-decoration: underline; }
+
+    .hero { max-width: 1200px; margin: 0 auto 48px; padding: 0 48px; }
+    .hero-content { background: var(--mustard); border-radius: 24px; padding: 48px 56px; text-align: center; }
+    .hero-content h1 { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; margin-bottom: 12px; }
+    .hero-content p { font-size: 16px; color: rgba(3,2,2,0.7); max-width: 520px; margin: 0 auto; }
+
+    .recipes-container { max-width: 1100px; margin: 0 auto; padding: 0 48px 80px; }
+    .recipes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+
+    .meal-card { background: white; border-radius: 20px; overflow: hidden; text-decoration: none; color: var(--black); box-shadow: 0 2px 12px rgba(3,2,2,0.06); transition: transform 0.2s, box-shadow 0.2s; display: block; }
+    .meal-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(3,2,2,0.1); }
+    .meal-card-image { aspect-ratio: 16/9; background: #e8e0d5; overflow: hidden; }
+    .meal-card-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .meal-card-body { padding: 20px 22px 24px; }
+    .meal-card-body h3 { font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; margin-bottom: 8px; line-height: 1.3; }
+    .cost-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: #2e7d32; margin-bottom: 10px; }
+    .cost-dot { width: 8px; height: 8px; border-radius: 50%; background: #4CAF50; }
+    .meal-card-body p { font-size: 15px; color: rgba(3,2,2,0.65); line-height: 1.5; margin-bottom: 16px; }
+    .view-recipe { font-size: 15px; font-weight: 600; color: var(--pink); text-decoration: none; }
+    .view-recipe:hover { text-decoration: underline; }
+
+    .footer { max-width: 1200px; margin: 60px auto 40px; padding: 0 48px; text-align: center; }
+    .back-link-bottom { display: inline-flex; align-items: center; gap: 8px; color: var(--pink); text-decoration: none; font-weight: 600; }
+
+    .picnic-tea { max-width: 1200px; margin: 40px auto 60px; padding: 0 48px; }
+    .picnic-box { background: #E5C868; border-radius: 24px; padding: 48px 56px; text-align: center; }
+    .picnic-icon { width: 46px; height: 46px; background: #F6979A; border: 2px solid #030202; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+    .picnic-box h2 { font-family: var(--font-heading); font-size: 1.85rem; font-weight: 800; margin-bottom: 16px; }
+    .picnic-box p { font-size: 16px; color: #333; max-width: 620px; margin: 0 auto; line-height: 1.65; }
+  </style>
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="images/logo.jpg" alt="What's For Tea">
+      </a>
+      <nav>
+        <ul class="site-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="real-recipes.html">Real Recipes</a></li>
+          <li><a href="all-recipes.html">All Recipes</a></li>
+          <li><a href="weekly-plan.html" class="active">Weekly Plan</a></li>
+        </ul>
+      </nav>
+      <a href="weekly-plan.html" class="btn-cta">Weekly Plans</a>
+    </div>
+  </header>
+
+  <!-- Back Link -->
+  <div class="page-header">
+    <a href="weekly-plan.html" class="back-link">← Back to Weekly Plans</a>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Week 15 Meal Plan</h1>
+      <p>7 simple, filling family meals planned out for you. No complicated recipes — just good food.</p>
+    </div>
+  </div>
+
+  
+
+  <!-- Recipes -->
+  <div class="recipes-container">
+    <div class="recipes-grid">
+      <a href="recipes/smash-burger-flatbreads-with-cheese.html" class="meal-card">
+        <div class="meal-card-image">
+          <img src="images/recipes/smash-burger-flatbreads-with-cheese/hero.jpg" alt="Smash Burger Flatbreads with Cheese">
+        </div>
+        <div class="meal-card-body">
+          <h3>Smash Burger Flatbreads with Cheese</h3>
+          <div class="cost-badge"><span class="cost-dot"></span> Mid cost</div>
+          <p>Crispy smashed beef patties with melted cheese on warm flatbreads.</p>
+          <span class="view-recipe">View Recipe →</span>
+        </div>
+      </a>
+      <a href="recipes/cheesy-chicken-quesadillas-with-cucumber-sticks.html" class="meal-card">
+        <div class="meal-card-image">
+          <img src="images/recipes/cheesy-chicken-quesadillas-with-cucumber-sticks/hero.jpg" alt="Cheesy Chicken Quesadillas with Cucumber Sticks">
+        </div>
+        <div class="meal-card-body">
+          <h3>Cheesy Chicken Quesadillas with Cucumber Sticks</h3>
+          <div class="cost-badge"><span class="cost-dot"></span> Mid cost</div>
+          <p>Golden, crispy wraps with shredded chicken, melted cheese and cucumber sticks.</p>
+          <span class="view-recipe">View Recipe →</span>
+        </div>
+      </a>
+      <a href="recipes/creamy-bacon-and-sweetcorn-pasta.html" class="meal-card">
+        <div class="meal-card-image">
+          <img src="images/recipes/creamy-bacon-and-sweetcorn-pasta/hero.jpg" alt="Creamy Bacon &amp; Sweetcorn Pasta">
+        </div>
+        <div class="meal-card-body">
+          <h3>Creamy Bacon &amp; Sweetcorn Pasta</h3>
+          <div class="cost-badge"><span class="cost-dot"></span> Low cost</div>
+          <p>Salty bacon and sweetcorn in a creamy sauce clinging to every piece of pasta.</p>
+          <span class="view-recipe">View Recipe →</span>
+        </div>
+      </a>
+      <a href="recipes/peri-peri-chicken-thighs-with-rice-and-peppers.html" class="meal-card">
+        <div class="meal-card-image">
+          <img src="images/recipes/peri-peri-chicken-thighs-with-rice-and-peppers/hero.jpg" alt="Peri-Peri Chicken Thighs with Rice &amp; Peppers">
+        </div>
+        <div class="meal-card-body">
+          <h3>Peri-Peri Chicken Thighs with Rice &amp; Peppers</h3>
+          <div class="cost-badge"><span class="cost-dot"></span> Mid cost</div>
+          <p>Mild peri-peri chicken thighs with peppery rice and lemon wedges.</p>
+          <span class="view-recipe">View Recipe →</span>
+        </div>
+      </a>
+      <a href="recipes/lemon-butter-salmon-with-sliced-roast-potatoes-and-green-beans.html" class="meal-card">
+        <div class="meal-card-image">
+          <img src="images/recipes/lemon-butter-salmon-with-sliced-roast-potatoes-and-green-beans/hero.jpg" alt="Lemon Butter Salmon with Sliced Roast Potatoes &amp; Green Beans">
+        </div>
+        <div class="meal-card-body">
+          <h3>Lemon Butter Salmon with Sliced Roast Potatoes &amp; Green Beans</h3>
+          <div class="cost-badge"><span class="cost-dot"></span> High-ish cost</div>
+          <p>Salmon in lemon butter with crispy sliced roast potatoes and green beans.</p>
+          <span class="view-recipe">View Recipe →</span>
+        </div>
+      </a>
+      <a href="recipes/sweet-and-sour-pork-steak-traybake-with-peppers-and-potatoes.html" class="meal-card">
+        <div class="meal-card-image">
+          <img src="images/recipes/sweet-and-sour-pork-steak-traybake-with-peppers-and-potatoes/hero.jpg" alt="Sweet &amp; Sour Pork Steak Traybake with Peppers &amp; Potatoes">
+        </div>
+        <div class="meal-card-body">
+          <h3>Sweet &amp; Sour Pork Steak Traybake with Peppers &amp; Potatoes</h3>
+          <div class="cost-badge"><span class="cost-dot"></span> Mid cost</div>
+          <p>Pork steaks, peppers and potatoes roasted in a glossy sweet and sour sauce.</p>
+          <span class="view-recipe">View Recipe →</span>
+        </div>
+      </a>
+      <a href="recipes/beef-mince-loaded-jackets-with-cheese-and-sweetcorn.html" class="meal-card">
+        <div class="meal-card-image">
+          <img src="images/recipes/beef-mince-loaded-jackets-with-cheese-and-sweetcorn/hero.jpg" alt="Beef Mince Loaded Jackets with Cheese &amp; Sweetcorn">
+        </div>
+        <div class="meal-card-body">
+          <h3>Beef Mince Loaded Jackets with Cheese &amp; Sweetcorn</h3>
+          <div class="cost-badge"><span class="cost-dot"></span> Low cost</div>
+          <p>Fluffy jackets piled with savoury beef mince, melted cheese and sweetcorn.</p>
+          <span class="view-recipe">View Recipe →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Picnic Tea -->
+  <div class="picnic-tea">
+    <div class="picnic-box">
+      <div class="picnic-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#030202" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10h18M3 10l2-6h14l2 6M5 10v10h14V10"/>
+          <path d="M8 10V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v4"/>
+          <path d="M9 18h6"/>
+        </svg>
+      </div>
+      <h2>Picnic Tea</h2>
+      <p>After Christmas, Picnic Tea earns its place. It&#x27;s not another meal to cook — it&#x27;s your guilt-free option to use up leftovers, or have a non-cooked tea when the fridge is full of bits. Leftover flatbreads and wraps, cheese, cold meats, cucumber and carrot sticks, salad that needs eating: put it all in the middle of the table and let everyone pick. No cooking, no guilt, no waste.</p>
+    </div>
+  </div>
+
+  <!-- Bottom Back Link -->
+  <div class="footer">
+    <a href="weekly-plan.html" class="back-link-bottom">← Back to Weekly Plans</a>
+  </div>
+
+</body>
+</html>
